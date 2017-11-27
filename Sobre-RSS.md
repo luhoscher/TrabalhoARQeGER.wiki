@@ -4,4 +4,4 @@ Os sites que disponibilizam o RSS exibem um link ou uma imagem alaranjada para i
 
 Os agregadores de notícias são sistemas que lêem os documentos RSS e os exibem amigavelmente. Existem alguns programas que, após serem instalados no seu computador, podem ser alimentados com os links RSS. Outros sistemas, mais práticos, são páginas na internet, e basta acessar o endereço da página para alimentar o sistema com os seus RSS preferidos.
 
-Fonte:[UFMG](https://www.ufmg.br/online/web/arquivos/003127.shtml)
+Fonte: [UFMG](https://www.ufmg.br/online/web/arquivos/003127.shtml)
