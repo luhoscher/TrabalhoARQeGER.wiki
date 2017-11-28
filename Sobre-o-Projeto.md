@@ -1,4 +1,4 @@
-### Projetos:
+### Projetos
 
 * Modulo1
 * Modulo2
@@ -41,9 +41,9 @@ As notícias encontradas precisam ser enviadas por e-mail (somente enviar títul
 * Deve ser utilizado o banco de dados SQLite, com o objetivo de facilitar a instalação dos softwares
 * A busca das notícias deve utilizar a tecnologia RSS
 O trabalho deve ser compatível os sites preferidos de João. Segue a URL RSS destes sites:
-◦ http://www.valor.com.br/rss
-◦ http://rss.uol.com.br/feed/economia.xml
-◦ http://www.infomoney.com.br/ultimas-noticias/rss
+http://www.valor.com.br/rss
+http://rss.uol.com.br/feed/economia.xml
+http://www.infomoney.com.br/ultimas-noticias/rss
 
 * Deve ser desenvolvido dois softwares (módulos):
 ◦ Software 1:
