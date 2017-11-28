@@ -4,7 +4,7 @@ Antes de começar, você vai precisar das seguintes biblotecas:
 
 mail.jar
 activation.jar
-Você encontra as bibliotecas contidas em um único arquivo, no endereço da [Oracle] http://www.oracle.com/technetwork/java/index-138643.html).
+Você encontra as bibliotecas contidas em um único arquivo, no endereço da [Oracle](http://www.oracle.com/technetwork/java/index-138643.html).
 
 Crie uma biblioteca chamada JavaMail utilizando os arquivos mail.jar e activation.jar contidos no arquivo compactado. Depois, configure o seu projeto para utilizar a biblioteca JavaMail.
 
